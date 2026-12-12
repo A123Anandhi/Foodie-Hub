@@ -1,0 +1,142 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallary-Menu</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: darkcyan;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:25px 60px;
+    background-color: #351b12;
+    color: white;
+}
+nav a{
+    color:white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+.gallary{
+     text-align: center;
+    padding: 50px;
+     background-color: #fff5e6;
+}
+.gallary h1{
+    font-size: 40px;
+    color: #351b12;
+}
+.gallary p{
+    font-size: 18px;
+    margin-top: 10px;
+    color: #a64b25;
+}
+.gallary-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+.gallary-item{
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px lightgray;
+}
+.gallary-item img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+    gap: 10px;
+}
+.gallary-item img:hover{
+    transform: scale(1.1);
+}
+/* Gallery Image Hover */
+
+.gallery-item img {
+    transition: transform 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+/* Button Hover */
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #351b12;
+    color: white;
+}
+nav a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff8c42;
+}
+    </style>
+</head>
+<body>
+    <body class="foodie">
+    <header>
+    <h1 class="food">Foodie Hub</h1>
+
+    
+    <nav>
+        <a href="{% url 'ownfoodie' %}">Home</a>
+        <a href="{% url 'About' %}">About</a>
+        <a href="{% url 'menu' %}">Menu</a>
+        <a href="{% url 'gallary' %}">Gallery</a>
+        <a href="{% url 'contact' %}">Contact</a>
+    </nav>
+    </header>
+    <section class="gallary">
+        <h1>Our Gallery</h1>
+        <p>A Taste of Our Restaurant</p>
+
+        <div class="gallary-container">
+
+            <div class="gallary-item">
+                <img src="{% static 'images/gallary1.jpg' %}" alt="Chiken briyani" width="150" height="150">
+            </div>
+
+            <div class="gallary-item">
+                <img src="{% static 'images/gallary2.jpg' %}" alt="Pizza"  width="150" height="150">
+            </div>
+
+            <div class="gallary-item">
+                <img src="{% static 'images/gallary3.jpg' %}" alt="Burger"  width="150" height="150">
+            </div>
+
+            <div class="gallary-item">
+                <img src="{% static 'images/gallary4.jpg' %}" alt="Fried Rice"  width="150" height="150">
+            </div>
+
+            <div class="gallary-item">
+                <img src="{% static 'images/gallary5.jpg' %}" alt="Fried Chiken" width="150" height="150">
+            </div>
+
+            <div class="gallary-item">
+                <img src="{% static 'images/gallary6.jpg' %}" alt="Cool Drinks"  width="150" height="150">
+            </div>
+        </div>
+    </section>
+</body>
+</html>
