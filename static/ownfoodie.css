@@ -42,14 +42,17 @@ nav a{
 }
 .explore-btn{
     padding: 15px 25px;
-    margin-top: 25px;
+    margin-top: 30px;
     background-color: #a64b25;
     color: white;
     border: none;
     cursor: pointer;
-    border-radius: 8px;
+    border-radius: 20px;
     font-size: 16px;
-    transition: 0.3s;
+    transition: all 0.3s ease;
+    display:inline-block;
+    text-decoration:none;
+    font-weight:bold;
 }
 .explore-btn:hover {
     background-color: #351b12;
