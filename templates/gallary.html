@@ -129,6 +129,29 @@ nav a:hover {
 }
     </style>
     <link rel="stylesheet" href="{% static 'responsive.css' %}">
+    <style>
+    .gallary-item {
+        height: 220px !important;
+        overflow: hidden !important;
+    }
+
+    .gallary-item img {
+        width: 100% !important;
+        height: 220px !important;
+        object-fit: cover !important;
+        display: block !important;
+    }
+
+    @media (max-width: 768px) {
+        .gallary-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+        }
+        .gallary-item,
+        .gallary-item img {
+            height: 160px !important;
+        }
+    }
+</style>
 </head>
 <body>
     <body class="foodie">
