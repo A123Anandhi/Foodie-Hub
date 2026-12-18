@@ -1,4 +1,8 @@
 /* Final Clean Responsive CSS for Foodie Hub */
+/* Desktop + Mobile rendukum background color (#fff7e6 cream) apply aaga */
+body, section, main {
+    background-color: #fff7e6 !important;
+}
 * {
     box-sizing: border-box;
 }
