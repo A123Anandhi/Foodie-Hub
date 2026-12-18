@@ -83,5 +83,30 @@ img {
         height: auto !important;
         border-radius: 10px !important;
     }
+    /* 1. Gallery page background color (#fff7e6 cream) About & Menu kum apply aaga */
+body, section, main {
+    background-color: #fff7e6 !important;
+}
+
+/* 2. About page: "About our restaurant" & paragraphs center align aaga */
+.about-text h1,
+.about-text h2,
+.about-text p,
+section h1,
+section h2 {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* 3. Gallery images kulla irukkura extra white gap poga (full fit) */
+.gallery img,
+.gallery-container img,
+.gallery-grid img {
+    width: 100% !important;
+    height: 180px !important;
+    object-fit: cover !important;
+    display: block !important;
+}
 }
 
