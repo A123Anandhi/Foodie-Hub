@@ -98,15 +98,45 @@ section h2 {
     margin-left: auto !important;
     margin-right: auto !important;
 }
+/* Gallery: 2 intermediate-size images per row, box full ah fill aaga */
+.gallery,
+.gallery-container,
+.gallery-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 15px !important;
+    padding: 15px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+}
 
-/* 3. Gallery images kulla irukkura extra white gap poga (full fit) */
+/* Ovvoru gallery boxum fixed clean height oda full ah fill aaga */
+.gallery div,
+.gallery-container div,
+.gallery-grid div,
+.gallery-item,
+.gallery-card {
+    width: 100% !important;
+    height: 160px !important;
+    overflow: hidden !important;
+    border-radius: 12px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Image entha empty white space um illama box full ah fit aaga */
 .gallery img,
 .gallery-container img,
-.gallery-grid img {
+.gallery-grid img,
+.gallery-item img,
+.gallery-card img {
     width: 100% !important;
-    height: 180px !important;
+    height: 100% !important;
     object-fit: cover !important;
     display: block !important;
+    border-radius: 12px !important;
 }
+
 }
 
