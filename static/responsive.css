@@ -1,0 +1,48 @@
+/* Common Responsive Design for All Pages */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+    }
+
+    form, .container, .card, .box, .menu-container, .gallery-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 10px auto !important;
+    }
+
+    .grid, .row, .flex-container, .menu-items, .gallery {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    h1 {
+        font-size: 24px !important;
+    }
+
+    h2 {
+        font-size: 20px !important;
+    }
+}
