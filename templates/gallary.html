@@ -91,12 +91,29 @@ nav a {
 nav a:hover {
     color: #ff8c42;
 }
-        @media (max-width: 768px) {
-    img {
-        width: 100% !important;
-        height: 160px !important;
-        object-fit: cover !important;
+       @media (max-width: 768px) {
+    .gallary {
+        padding: 25px 15px !important;
     }
+
+    .gallary-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 15px !important;
+        margin-top: 25px !important;
+    }
+
+    .gallary-item {
+        height: 160px !important;
+        width: 100% !important;
+    }
+
+    .gallary-item img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        display: block !important;
+    }
+}
 }
     </style>
     <link rel="stylesheet" href="{% static 'responsive.css' %}">
